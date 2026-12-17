@@ -1,2 +1,4 @@
 *.o
 lab3_tests
+html/
+latex/
